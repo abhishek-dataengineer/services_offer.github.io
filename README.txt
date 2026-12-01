@@ -1,53 +1,51 @@
-
-If present, **remove the opening and closing backticks surrounding the entire README.**
-
-Your file should start directly with:
-
-```markdown
 # Abhishek Kumar | Professional Portfolio
 
-![Portfolio](https://img.shields.io/badge/Portfolio-Live-00C853?style=for-the-badge)
-```
-
-## Step 3: Click Preview
-
-Before committing the changes, click the **Preview** tab in the GitHub editor.
-
-It should render something like this:
-
----
-
-# Abhishek Kumar | Professional Portfolio
-
-<row wrap="wrap" gap={1}>
-  {#each [["PORTFOLIO","LIVE","#00a65a"],["EXPERIENCE","5+ YEARS","#007ec6"],["DATA","ENGINEERING","#e67e22"],["ARTIFICIAL","INTELLIGENCE","#8957e5"]] as item}
-    <row gap={0} radius="sm" clip={true}>
-      <box background="#555555" padding={1}><text color="#ffffff" weight="medium" size="xs">{item[0]}</text></box>
-      <box background={item[2]} padding={1}><text color="#ffffff" weight="medium" size="xs">{item[1]}</text></box>
-    </row>
-  {/each}
-</row>
+![Experience](https://img.shields.io/badge/Experience-5%2B_Years-blue?style=for-the-badge)
+![Data Engineering](https://img.shields.io/badge/Data-Engineering-orange?style=for-the-badge)
+![GenAI](https://img.shields.io/badge/Generative-AI-purple?style=for-the-badge)
 
 ## 👋 About Me
 
-I am a Senior Data Engineer with 5+ years of professional experience in Data Engineering, Cloud Computing, Big Data Processing, and Analytics, with a growing focus on Artificial Intelligence and Generative AI.
+Senior Data Engineer with 5+ years of experience across IQVIA, Deloitte, and Capgemini.
 
-My professional journey includes working with organizations such as **IQVIA, Deloitte, and Capgemini**.
+Passionate about Data Engineering, Cloud Computing, Generative AI, technology consulting, and content creation.
 
-## 🛠️ Services We Offer
+## 🚀 Services We Offer
 
-| Technical Services | Non-Technical Services |
-|---|---|
-| Data Engineering | Copywriting |
-| AI Data Engineering | Career Guidance |
-| Databricks Data Engineering | Resume Review |
-| Azure Data Engineering | Consulting |
-| Full Stack Development | Interview Preparation |
+### 💻 Technical Services
+
+- **Data Engineering** — ETL, SQL, Python, PySpark, and data pipelines.
+- **AI Data Engineering** — LLMs, RAG, LangChain, LangGraph, Agentic AI, and MCP.
+- **Databricks Data Engineering** — Delta Lake, Unity Catalog, and Medallion Architecture.
+- **Azure Data Engineering** — ADF, ADLS Gen2, and Azure Synapse.
+- **Full Stack Development** — .NET, React, Angular, Databases, APIs, and Microservices.
+
+### ✍️ Non-Technical Services
+
+- Copywriting & Content Writing
+- Career Guidance & Consulting
+- Resume Review & Optimization
+- Interview Preparation & Mentorship
+
+## 🌐 About This Portfolio
+
+A responsive professional portfolio featuring cinematic 3D animations, interactive typography, technical projects, professional experience, and an integrated service inquiry form.
+
+**Built with:** HTML, CSS, JavaScript, Canvas API, Formspree, and GitHub Pages.
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abhishek0709/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/abhishek-dataengineer)
+[![YouTube Tech](https://img.shields.io/badge/YouTube-Tech-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@abkumar-yt)
+[![YouTube Vlogs](https://img.shields.io/badge/YouTube-Vlogs-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@KumarAbhishekVlogsChannel)
+[![Topmate](https://img.shields.io/badge/Topmate-Consulting-orange?style=for-the-badge)](https://topmate.io/abkumar)
+[![Email](https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail)](mailto:codecomet.query@gmail.com)
 
 ---
 
-## Step 4: Commit changes
+📍 Bengaluru, India
 
-Once the Preview looks correct, click **Commit changes**.
+**Build. Learn. Innovate. Grow.**
 
-**You don't need to rewrite the entire README.** The Markdown content I provided earlier is compatible with GitHub. Most likely, you only need to remove the outer code-block backticks. Keep the internal code block used for the repository folder structure.
+© 2026 Abhishek Kumar. All rights reserved.
